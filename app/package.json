@@ -1,0 +1,24 @@
+{
+  "name": "mongodb-atlas-consistency-demo",
+  "version": "1.0.0",
+  "description": "HTTP service demonstrating tunable consistency with MongoDB Atlas",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js"
+  },
+  "keywords": [
+    "mongodb",
+    "atlas",
+    "consistency",
+    "express",
+    "replica-set"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongodb": "^6.3.0",
+    "dotenv": "^16.3.1"
+  }
+}
